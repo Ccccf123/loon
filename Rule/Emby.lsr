@@ -1,16 +1,47 @@
 
 
-DOMAIN, cc.coemn.com
-DOMAIN, cf-cdn1.nebula-media.org
-DOMAIN, cminf.sfcat.link
-DOMAIN, cuinf.sfcat.link
-DOMAIN, emby-cdn1.nebula-media.org
-DOMAIN, emby.nebula-media.org
-DOMAIN, notnetflix.cos.cat
-DOMAIN, starharn-cf.nebula-media.org
-DOMAIN, starharn.nebula-media.org
-DOMAIN, web-starharn.nebula-media.org
-DOMAIN, web.nebula-media.org
+[Rule]
+# BBemby
+DOMAIN,emby.bbqwq.com
+
+# 纸片人
+DOMAIN,stream.embyplus.org
+
+# 守候
+DOMAIN,server3.cn2gias.uk
+DOMAIN,s3.array2026.com
+
+# 宸橙
+DOMAIN,embycc.wybcs.work
+
+# 非越媒体
+DOMAIN,media.emby.pro
+
+# 小鸡
+DOMAIN,stream-1.sadchicktv.com
+
+# 大厨菜单
+DOMAIN,oss.thxnk.cc
+
+# 步兵营地
+DOMAIN,emby.111449.xyz
+
+DOMAIN,media.asubaka.de
+DOMAIN,speedtest-babybus.apple-cdn.net
+DOMAIN,emby.dnscf.dpdns.org
+
+# Lily
+DOMAIN-SUFFIX,lilyemby.app
+
+# 墨云阁
+DOMAIN-SUFFIX,mobaiemby.site
+
+# 守候
+DOMAIN-SUFFIX,cn2gias.uk
+
+# 这只猫
+DOMAIN-SUFFIX,eu.org
+
 DOMAIN-SUFFIX, m.mobaiemby.site
 DOMAIN-SUFFIX, 123456.al
 DOMAIN-SUFFIX, 16bit.cfd
