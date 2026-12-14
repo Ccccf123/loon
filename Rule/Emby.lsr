@@ -1,221 +1,237 @@
-
+# Emby 规则集（Loon 远程规则集格式）
+# 来源：https://github.com/Ccccf123/EgernX/blob/main/Rules/Emby.yaml（Egern 格式转换）
+# 条数：共 209 条（DOMAIN 13 + DOMAIN-SUFFIX 187 + IP-CIDR 9）
+# 合并说明：新版（EgernX Rules/Emby.yaml 转换，199 条）与仓库旧版 loon/Rule/Emby.lsr（195 条）合并去重，旧版独有 10 条补入域名后缀段末尾
+# 策略在 Loon 配置 [Remote Rule] 引用时用 policy= 指定，本文件不含策略名
 
 [Rule]
+
+# ===== 精确域名（原 domain_set）=====
 # BBemby
 DOMAIN,emby.bbqwq.com
-
 # 纸片人
 DOMAIN,stream.embyplus.org
-
 # 守候
 DOMAIN,server3.cn2gias.uk
 DOMAIN,s3.array2026.com
-
 # 宸橙
 DOMAIN,embycc.wybcs.work
-
 # 非越媒体
+DOMAIN,cf.sfcj.org
 DOMAIN,media.emby.pro
-
 # 小鸡
 DOMAIN,stream-1.sadchicktv.com
-
 # 大厨菜单
 DOMAIN,oss.thxnk.cc
-
 # 步兵营地
 DOMAIN,emby.111449.xyz
-
 DOMAIN,media.asubaka.de
 DOMAIN,speedtest-babybus.apple-cdn.net
 DOMAIN,emby.dnscf.dpdns.org
 
+# ===== 域名后缀（原 domain_suffix_set）=====
 # Lily
 DOMAIN-SUFFIX,lilyemby.app
-
 # 墨云阁
 DOMAIN-SUFFIX,mobaiemby.site
-
 # 守候
 DOMAIN-SUFFIX,cn2gias.uk
-
 # 这只猫
 DOMAIN-SUFFIX,eu.org
+# 月饼
+DOMAIN-SUFFIX,emby.my
+DOMAIN-SUFFIX,louyumingdeshizhu.com
+DOMAIN-SUFFIX,123456.al
+DOMAIN-SUFFIX,16bit.cfd
+DOMAIN-SUFFIX,20120714.xyz
+DOMAIN-SUFFIX,252798.xyz
+DOMAIN-SUFFIX,285286.xyz
+DOMAIN-SUFFIX,3767483.xyz
+DOMAIN-SUFFIX,404.sb
+DOMAIN-SUFFIX,4545.cf
+DOMAIN-SUFFIX,581658.best
+DOMAIN-SUFFIX,7777777.buzz
+DOMAIN-SUFFIX,785858.xyz
+DOMAIN-SUFFIX,9191001.xyz
+DOMAIN-SUFFIX,91ai.de
+DOMAIN-SUFFIX,9521732.xyz
+DOMAIN-SUFFIX,acemby.org
+DOMAIN-SUFFIX,agahk.odysseyplus.site
+DOMAIN-SUFFIX,agan2.vip
+DOMAIN-SUFFIX,agasg.odysseyplus.site
+DOMAIN-SUFFIX,agon.cf
+DOMAIN-SUFFIX,alphatvapp.top
+DOMAIN-SUFFIX,as174.de
+DOMAIN-SUFFIX,az-hk.embyclub.com
+DOMAIN-SUFFIX,azsgp.embyclub.com
+DOMAIN-SUFFIX,baisi.pro
+DOMAIN-SUFFIX,bangumi.ca
+DOMAIN-SUFFIX,bddup.com
+DOMAIN-SUFFIX,bili.de
+DOMAIN-SUFFIX,bili.rip
+DOMAIN-SUFFIX,blueseacdn.com
+DOMAIN-SUFFIX,carlos.trade
+DOMAIN-SUFFIX,carryz.net
+DOMAIN-SUFFIX,catlinks.co.uk
+DOMAIN-SUFFIX,cc.ccemby.tk
+DOMAIN-SUFFIX,cc.semby.ink
+DOMAIN-SUFFIX,cf.odysseyplus.site
+DOMAIN-SUFFIX,charontv.com
+DOMAIN-SUFFIX,cherrytv.one
+DOMAIN-SUFFIX,ciallo.party
+DOMAIN-SUFFIX,cinema.facmata.net
+DOMAIN-SUFFIX,deja-vu.beauty
+DOMAIN-SUFFIX,dicarerhome.com
+DOMAIN-SUFFIX,e.degyax.one
+DOMAIN-SUFFIX,ednovas.org
+DOMAIN-SUFFIX,em.ssky.me
+DOMAIN-SUFFIX,emby-cf.plusmedia.site
+DOMAIN-SUFFIX,emby-sg.plusmedia.site
+DOMAIN-SUFFIX,emby.aiyowei.ml
+DOMAIN-SUFFIX,emby.bid
+DOMAIN-SUFFIX,emby.cjpc.cc
+DOMAIN-SUFFIX,emby.cl
+DOMAIN-SUFFIX,emby.cn2gias.uk
+DOMAIN-SUFFIX,emby.date
+DOMAIN-SUFFIX,emby.eu.org
+DOMAIN-SUFFIX,emby.flowercloud
+DOMAIN-SUFFIX,emby.immtel.com
+DOMAIN-SUFFIX,emby.kim
+DOMAIN-SUFFIX,emby.lcloud.wiki
+DOMAIN-SUFFIX,emby.loan
+DOMAIN-SUFFIX,emby.maying.club
+DOMAIN-SUFFIX,emby.mdss.cloud
+DOMAIN-SUFFIX,emby.ml
+DOMAIN-SUFFIX,emby.moe
+DOMAIN-SUFFIX,emby.neko.edu.rs
+DOMAIN-SUFFIX,emby.nexitally.com
+DOMAIN-SUFFIX,emby.nyancat.net
+DOMAIN-SUFFIX,emby.ok.edu.hk
+DOMAIN-SUFFIX,emby.otakudrive.life
+DOMAIN-SUFFIX,emby.plusmedia.site
+DOMAIN-SUFFIX,emby.pro
+DOMAIN-SUFFIX,emby.prprcloud.com
+DOMAIN-SUFFIX,emby.run
+DOMAIN-SUFFIX,emby.ssltd.xyz
+DOMAIN-SUFFIX,emby.trade
+DOMAIN-SUFFIX,emby.ws
+DOMAIN-SUFFIX,emby.xeton.dev
+DOMAIN-SUFFIX,emby.ytoo.li
+DOMAIN-SUFFIX,emby1.medi4.org
+DOMAIN-SUFFIX,emby2.medi4.org
+DOMAIN-SUFFIX,emby2.otakudrive.life
+DOMAIN-SUFFIX,emby77.cf
+DOMAIN-SUFFIX,emby77.org
+DOMAIN-SUFFIX,embyclub.com
+DOMAIN-SUFFIX,embymv.link
+DOMAIN-SUFFIX,embymv.me
+DOMAIN-SUFFIX,embymv.tk
+DOMAIN-SUFFIX,embyplus.club
+DOMAIN-SUFFIX,embyplus.org
+DOMAIN-SUFFIX,embyserver.ga
+DOMAIN-SUFFIX,embytv.cf
+DOMAIN-SUFFIX,feiniu.lol
+DOMAIN-SUFFIX,freetz.top
+DOMAIN-SUFFIX,gfwemby.org
+DOMAIN-SUFFIX,ggtt.cf
+DOMAIN-SUFFIX,goodisp.org
+DOMAIN-SUFFIX,gtlx.org
+DOMAIN-SUFFIX,gugumedia.link
+DOMAIN-SUFFIX,happyav.eu.org
+DOMAIN-SUFFIX,hovervan.org
+DOMAIN-SUFFIX,i109.com
+DOMAIN-SUFFIX,ii00.cc
+DOMAIN-SUFFIX,imetyou.top
+DOMAIN-SUFFIX,infinityfly.top
+DOMAIN-SUFFIX,jellyfin.xeton.dev
+DOMAIN-SUFFIX,ju.dog
+DOMAIN-SUFFIX,line.emby.men
+DOMAIN-SUFFIX,loseremby.org
+DOMAIN-SUFFIX,lucasmedia.top
+DOMAIN-SUFFIX,lyrebirdemby.com
+DOMAIN-SUFFIX,magpie.cyou
+DOMAIN-SUFFIX,magpiecdn.tech
+DOMAIN-SUFFIX,mcjoker.xyz
+DOMAIN-SUFFIX,misty.ltd
+DOMAIN-SUFFIX,mius.uk
+DOMAIN-SUFFIX,mjjemby.org
+DOMAIN-SUFFIX,movie.xeton.dev
+DOMAIN-SUFFIX,mulgore.net
+DOMAIN-SUFFIX,nanflix.net
+DOMAIN-SUFFIX,newpppp.com
+DOMAIN-SUFFIX,newwan.top
+DOMAIN-SUFFIX,nijigem.by
+DOMAIN-SUFFIX,nivod4.tv
+DOMAIN-SUFFIX,ntrrr.am.sb
+DOMAIN-SUFFIX,nvidia.rip
+DOMAIN-SUFFIX,ohhhh.org
+DOMAIN-SUFFIX,onyra.cc
+DOMAIN-SUFFIX,ouonet.org
+DOMAIN-SUFFIX,pilipili.club
+DOMAIN-SUFFIX,pilipiliultra.com
+DOMAIN-SUFFIX,pilipiliultra.top
+DOMAIN-SUFFIX,poloemby.xyz
+DOMAIN-SUFFIX,pololine.ml
+DOMAIN-SUFFIX,pornemby.club
+DOMAIN-SUFFIX,post.cn2gias.uk
+DOMAIN-SUFFIX,pub1.emby.wtf
+DOMAIN-SUFFIX,pub1.term.wtf
+DOMAIN-SUFFIX,pub1back.emby.wtf
+DOMAIN-SUFFIX,pub1cf.emby.wtf
+DOMAIN-SUFFIX,pub2.emby.wtf
+DOMAIN-SUFFIX,pub2.term.wtf
+DOMAIN-SUFFIX,pub2back.emby.wtf
+DOMAIN-SUFFIX,pub2cf.emby.wtf
+DOMAIN-SUFFIX,pub3.emby.wtf
+DOMAIN-SUFFIX,pub3.term.wtf
+DOMAIN-SUFFIX,pub3back.emby.wtf
+DOMAIN-SUFFIX,pub3cf.emby.wtf
+DOMAIN-SUFFIX,reddust.link
+DOMAIN-SUFFIX,ru.odysseyplus.site
+DOMAIN-SUFFIX,servers.xeton.dev
+DOMAIN-SUFFIX,shrekmedia.org
+DOMAIN-SUFFIX,shuipo.lol
+DOMAIN-SUFFIX,speedx.one
+DOMAIN-SUFFIX,starcat.eu.org
+DOMAIN-SUFFIX,staryuki.com
+DOMAIN-SUFFIX,stream.ntrrr.top
+DOMAIN-SUFFIX,stream.synn.cc
+DOMAIN-SUFFIX,studyfun.live
+DOMAIN-SUFFIX,tanhuatv.site
+DOMAIN-SUFFIX,texon.fans
+DOMAIN-SUFFIX,theluyuan.com
+DOMAIN-SUFFIX,tkremby.xyz
+DOMAIN-SUFFIX,tv.worldline.space
+DOMAIN-SUFFIX,uuuoo.cc
+DOMAIN-SUFFIX,wiri.tk
+DOMAIN-SUFFIX,xiaoyi.one
+DOMAIN-SUFFIX,xmsl.org
+DOMAIN-SUFFIX,younoyes.com
+DOMAIN-SUFFIX,yunti.online
+DOMAIN-SUFFIX,zabc.net
+DOMAIN-SUFFIX,zi0.icu
+DOMAIN-SUFFIX,zn.al
+DOMAIN-SUFFIX,zox.show
 
-DOMAIN-SUFFIX, m.mobaiemby.site
-DOMAIN-SUFFIX, 123456.al
-DOMAIN-SUFFIX, 16bit.cfd
-DOMAIN-SUFFIX, 20120714.xyz
-DOMAIN-SUFFIX, 252798.xyz
-DOMAIN-SUFFIX, 285286.xyz
-DOMAIN-SUFFIX, 404.sb
-DOMAIN-SUFFIX, 4545.cf
-DOMAIN-SUFFIX, 581658.best
-DOMAIN-SUFFIX, 7777777.buzz
-DOMAIN-SUFFIX, 9191001.xyz
-DOMAIN-SUFFIX, 91ai.de
-DOMAIN-SUFFIX, 9521732.xyz
-DOMAIN-SUFFIX, acemby.org
-DOMAIN-SUFFIX, agahk.odysseyplus.site
-DOMAIN-SUFFIX, agan2.vip
-DOMAIN-SUFFIX, agasg.odysseyplus.site
-DOMAIN-SUFFIX, agon.cf
-DOMAIN-SUFFIX, alphatvapp.top
-DOMAIN-SUFFIX, as174.de
-DOMAIN-SUFFIX, tv.ash.yt
-DOMAIN-SUFFIX, ask.ash.yt
-DOMAIN-SUFFIX, az-hk.embyclub.com
-DOMAIN-SUFFIX, azsgp.embyclub.com
-DOMAIN-SUFFIX, baisi.pro
-DOMAIN-SUFFIX, bangumi.ca
-DOMAIN-SUFFIX, bddup.com
-DOMAIN-SUFFIX, bili.de
-DOMAIN-SUFFIX, bili.rip
-DOMAIN-SUFFIX, blueseacdn.com
-DOMAIN-SUFFIX, carlos.trade
-DOMAIN-SUFFIX, carryz.net
-DOMAIN-SUFFIX, catlinks.co.uk
-DOMAIN-SUFFIX, cc.ccemby.tk
-DOMAIN-SUFFIX, cc.semby.ink
-DOMAIN-SUFFIX, cf.odysseyplus.site
-DOMAIN-SUFFIX, charontv.com
-DOMAIN-SUFFIX, cherrytv.one
-DOMAIN-SUFFIX, cinema.facmata.net
-DOMAIN-SUFFIX, deja-vu.beauty
-DOMAIN-SUFFIX, dicarerhome.com
-DOMAIN-SUFFIX, e.degyax.one
-DOMAIN-SUFFIX, ednovas.org
-DOMAIN-SUFFIX, em.ssky.me
-DOMAIN-SUFFIX, emby-cf.plusmedia.site
-DOMAIN-SUFFIX, emby-myg-de.vfing.de
-DOMAIN-SUFFIX, emby-sg.plusmedia.site
-DOMAIN-SUFFIX, emby.aiyowei.ml
-DOMAIN-SUFFIX, emby.my
-DOMAIN-SUFFIX, emby.cjpc.cc
-DOMAIN-SUFFIX, emby.cl
-DOMAIN-SUFFIX, server3.cn2gias.uk
-DOMAIN-SUFFIX, emby.date
-DOMAIN-SUFFIX, emby.eu.org
-DOMAIN-SUFFIX, emby.flowercloud
-DOMAIN-SUFFIX, emby.immtel.com
-DOMAIN-SUFFIX, emby.kim
-DOMAIN-SUFFIX, emby.lcloud.wiki
-DOMAIN-SUFFIX, emby.loan
-DOMAIN-SUFFIX, emby.maying.club
-DOMAIN-SUFFIX, emby.mdss.cloud
-DOMAIN-SUFFIX, lilyemby.my
-DOMAIN-SUFFIX, emby.moe
-DOMAIN-SUFFIX, emby.neko.edu.rs
-DOMAIN-SUFFIX, emby.nexitally.com
-DOMAIN-SUFFIX, emby.nyancat.net
-DOMAIN-SUFFIX, emby.ok.edu.hk
-DOMAIN-SUFFIX, emby.otakudrive.life
-DOMAIN-SUFFIX, emby.plusmedia.site
-DOMAIN-SUFFIX, emby.pro
-DOMAIN-SUFFIX, emby.prprcloud.com
-DOMAIN-SUFFIX, emby.run
-DOMAIN-SUFFIX, emby.ssltd.xyz
-DOMAIN-SUFFIX, emby.trade
-DOMAIN-SUFFIX, emby.ws
-DOMAIN-SUFFIX, emby.wtf
-DOMAIN-SUFFIX, emby.xeton.dev
-DOMAIN-SUFFIX, emby.ytoo.li
-DOMAIN-SUFFIX, emby1.medi4.org
-DOMAIN-SUFFIX, emby2.medi4.org
-DOMAIN-SUFFIX, emby2.otakudrive.life
-DOMAIN-SUFFIX, emby77.cf
-DOMAIN-SUFFIX, emby77.org
-DOMAIN-SUFFIX, embyclub.com
-DOMAIN-SUFFIX, embymv.link
-DOMAIN-SUFFIX, embymv.me
-DOMAIN-SUFFIX, embymv.tk
-DOMAIN-SUFFIX, embyplus.club
-DOMAIN-SUFFIX, embyplus.org
-DOMAIN-SUFFIX, embyserver.ga
-DOMAIN-SUFFIX, embytv.cf
-DOMAIN-SUFFIX, emby.kongcheng666.dpdns.org
-DOMAIN-SUFFIX, freetz.top
-DOMAIN-SUFFIX, gfwemby.org
-DOMAIN-SUFFIX, ggtt.cf
-DOMAIN-SUFFIX, goodisp.org
-DOMAIN-SUFFIX, gtlx.org
-DOMAIN-SUFFIX, gugumedia.link
-DOMAIN-SUFFIX, happyav.eu.org
-DOMAIN-SUFFIX, hovervan.org
-DOMAIN-SUFFIX, i109.com
-DOMAIN-SUFFIX, ii00.cc
-DOMAIN-SUFFIX, imetyou.top
-DOMAIN-SUFFIX, infinityfly.top
-DOMAIN-SUFFIX, jellyfin.xeton.dev
-DOMAIN-SUFFIX, ju.dog
-DOMAIN-SUFFIX, line.emby.men
-DOMAIN-SUFFIX, loseremby.org
-DOMAIN-SUFFIX, lucasmedia.top
-DOMAIN-SUFFIX, lyrebirdemby.com
-DOMAIN-SUFFIX, magpie.cyou
-DOMAIN-SUFFIX, magpiecdn.tech
-DOMAIN-SUFFIX, mcjoker.xyz
-DOMAIN-SUFFIX, misty.ltd
-DOMAIN-SUFFIX, mius.uk
-DOMAIN-SUFFIX, mjjemby.org
-DOMAIN-SUFFIX, movie.xeton.dev
-DOMAIN-SUFFIX, mulgore.net
-DOMAIN-SUFFIX, nanflix.net
-DOMAIN-SUFFIX, newpppp.com
-DOMAIN-SUFFIX, newwan.top
-DOMAIN-SUFFIX, nijigem.by
-DOMAIN-SUFFIX, nivod4.tv
-DOMAIN-SUFFIX, ntrrr.am.sb
-DOMAIN-SUFFIX, nvidia.rip
-DOMAIN-SUFFIX, ohhhh.org
-DOMAIN-SUFFIX, onyra.cc
-DOMAIN-SUFFIX, ouonet.org
-DOMAIN-SUFFIX, pilipili.club
-DOMAIN-SUFFIX, pilipiliultra.com
-DOMAIN-SUFFIX, pilipiliultra.top
-DOMAIN-SUFFIX, poloemby.xyz
-DOMAIN-SUFFIX, pololine.ml
-DOMAIN-SUFFIX, pornemby.club
-DOMAIN-SUFFIX, post.cn2gias.uk
-DOMAIN-SUFFIX, pub1.emby.wtf
-DOMAIN-SUFFIX, pub1back.emby.wtf
-DOMAIN-SUFFIX, pub1cf.emby.wtf
-DOMAIN-SUFFIX, pub2.emby.wtf
-DOMAIN-SUFFIX, pub2back.emby.wtf
-DOMAIN-SUFFIX, pub2cf.emby.wtf
-DOMAIN-SUFFIX, pub3.emby.wtf
-DOMAIN-SUFFIX, pub3back.emby.wtf
-DOMAIN-SUFFIX, pub3cf.emby.wtf
-DOMAIN-SUFFIX, reddust.link
-DOMAIN-SUFFIX, ru.odysseyplus.site
-DOMAIN-SUFFIX, servers.xeton.dev
-DOMAIN-SUFFIX, shuipo.lol
-DOMAIN-SUFFIX, speedx.one
-DOMAIN-SUFFIX, sfcj.org
-DOMAIN-SUFFIX, starcat.eu.org
-DOMAIN-SUFFIX, stream.ntrrr.top
-DOMAIN-SUFFIX, stream.synn.cc
-DOMAIN-SUFFIX, studyfun.live
-DOMAIN-SUFFIX, tanhuatv.site
-DOMAIN-SUFFIX, texon.fans
-DOMAIN-SUFFIX, tkremby.xyz
-DOMAIN-SUFFIX, tv.ash.yt
-DOMAIN-SUFFIX, tv.worldline.space
-DOMAIN-SUFFIX, uuuoo.cc
-DOMAIN-SUFFIX, wiri.tk
-DOMAIN-SUFFIX, xiaoyi.one
-DOMAIN-SUFFIX, xmsl.org
-DOMAIN-SUFFIX, younoyes.com
-DOMAIN-SUFFIX, yunti.online
-DOMAIN-SUFFIX, zi0.icu
-DOMAIN-SUFFIX, zox.show
-DOMAIN-SUFFIX, speedtest-babybus.apple-cdn.net
-IP-CIDR, 152.53.67.239/32, no-resolve
-IP-CIDR, 168.119.137.205/32, no-resolve
-IP-CIDR, 188.172.228.49/32, no-resolve
-IP-CIDR, 195.128.100.146/32, no-resolve
-IP-CIDR, 195.128.102.208/32, no-resolve
-IP-CIDR, 195.201.86.86/32, no-resolve
-IP-CIDR, 202.61.247.129/32, no-resolve
-IP-CIDR, 202.61.255.248/32, no-resolve
-IP-CIDR, 212.90.120.164/32, no-resolve
+# 旧版独有补入（仓库 loon/Rule/Emby.lsr）
+DOMAIN-SUFFIX,m.mobaiemby.site
+DOMAIN-SUFFIX,tv.ash.yt
+DOMAIN-SUFFIX,ask.ash.yt
+DOMAIN-SUFFIX,emby-myg-de.vfing.de
+DOMAIN-SUFFIX,server3.cn2gias.uk
+DOMAIN-SUFFIX,lilyemby.my
+DOMAIN-SUFFIX,emby.wtf
+DOMAIN-SUFFIX,emby.kongcheng666.dpdns.org
+DOMAIN-SUFFIX,sfcj.org
+DOMAIN-SUFFIX,speedtest-babybus.apple-cdn.net
+
+# ===== IP 规则（原 ip_cidr_set，no-resolve）=====
+IP-CIDR,152.53.67.239/32,no-resolve
+IP-CIDR,168.119.137.205/32,no-resolve
+IP-CIDR,188.172.228.49/32,no-resolve
+IP-CIDR,195.128.100.146/32,no-resolve
+IP-CIDR,195.128.102.208/32,no-resolve
+IP-CIDR,195.201.86.86/32,no-resolve
+IP-CIDR,202.61.247.129/32,no-resolve
+IP-CIDR,202.61.255.248/32,no-resolve
+IP-CIDR,212.90.120.164/32,no-resolve
