@@ -9,6 +9,7 @@ http-response ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/adv\/getAdvPosit
 http-response ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterface\/getAdvPositionList script-path=https://raw.githubusercontent.com/Ccccf123/loon/main/Plugin/Lulutong.js, requires-body=true, tag=鹿路通广告列表空数据
 
 [Rewrite]
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appdata\/getCoreData reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/logAdvHitAndLook reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterface\/updateAdvHits reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/appInterface\/updateAdvPositionExposure reject-dict
