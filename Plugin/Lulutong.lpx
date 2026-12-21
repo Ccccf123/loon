@@ -1,12 +1,16 @@
 #!name=鹿路通去弹窗广告
-#!desc=拦截鹿路通首页弹窗广告接口 getAdvPositionInfo 及广告曝光上报。需要开启 MitM 并信任证书。2026-12-21 抓包实测接口。
+#!desc=拦截鹿路通首页弹窗广告接口 getAdvPositionInfo/getAdvPositionList 及广告曝光上报。需要开启 MitM 并信任证书。2026-12-21 抓包实测接口。
 #!author=Muse
 #!tag=去广告
 #!date=2026-12-21
 
 [Rewrite]
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/adv\/getAdvPositionInfo reject-dict
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterface\/getAdvPositionList reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/logAdvHitAndLook reject-dict
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterface\/updateAdvHits reject-dict
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/appInterface\/updateAdvPositionExposure reject-dict
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/updateAdvPositionExposureCountAndAdvClickCount reject-dict
 
 [MITM]
 hostname = ksappin.ksecard.cn
