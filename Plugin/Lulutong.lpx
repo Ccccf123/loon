@@ -10,6 +10,7 @@ http-response ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterfac
 
 [Rewrite]
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appdata\/getCoreData reject-dict
+^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appdata\/getCommonData reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/logAdvHitAndLook reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/app\/appInterface\/updateAdvHits reject-dict
 ^https:\/\/ksappin\.ksecard\.cn(?::\d+)?\/appapi\/appInterface\/updateAdvPositionExposure reject-dict
